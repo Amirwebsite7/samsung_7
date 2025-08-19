@@ -14,7 +14,7 @@ body {
 
 /* Hero section with S25 Ultra background */
 .hero {
-    background-image: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), url('../assets/s25-ultra-bg.jpg');
+    background-image: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), url('../assets/hero-bg.jpg');
     background-size: cover;
     background-position: center;
     height: 100vh;
@@ -64,6 +64,20 @@ main {
 
 .series-section {
     margin-bottom: 4rem;
+    padding: 4rem 2rem;
+}
+
+#m-series {
+    background-image: linear-gradient(rgba(0, 0, 0, 0.8), rgba(0, 0, 0, 0.8)), url('../assets/m-series-bg.jpg');
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    color: white;
+}
+
+#m-series .phone-card {
+    background-color: rgba(255, 255, 255, 0.9);
+    color: black;
 }
 
 h2 {
@@ -84,6 +98,13 @@ h2 {
     padding: 2rem;
     border-radius: 10px;
     transition: transform 0.3s;
+}
+
+.phone-card img {
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+    margin-bottom: 1.5rem;
 }
 
 .phone-card:hover {
